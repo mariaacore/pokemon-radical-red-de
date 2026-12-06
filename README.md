@@ -11,7 +11,7 @@ Dieses Repository ist die **Review- und Koordinationsstelle**. Es enthält keine
 | Text | 12.741 Einträge vollständig als KI-Entwurf übersetzt |
 | Menschliches Review | **0** — alle Einträge stehen auf `review: "ai"` |
 | Zeilenüberläufe | **0** echte Überläufe in 16 Kategorien |
-| Grafik | Trainerpass, Titel-Starttext und Summary-Labels nativ belegt |
+| Grafik | Trainerpass, Titel-Starttext und Summary-Labels nativ belegt; 5 weitere Textgrafiken identifiziert (2 Link-Warnungen, Orden, Box-Menü, Copyright), Übersetzung wartet auf den Freeze |
 | Bot-Abdeckung | 264 von 12.741 Einträgen = **2,072 %** mit mindestens einer gesehenen Seite |
 | Release | Freeze bis **09.12.2026**, danach erster Patch |
 
