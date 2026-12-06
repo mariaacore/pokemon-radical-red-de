@@ -11,7 +11,7 @@
 
 - [x] Trainerpass, Titel-Starttext, Summary-Labels.
 - [x] Native VRAM-Beweise und Pointer-Prüfung.
-- [x] Verbleibende Menü- und Warnbilder klassifiziert: 3 done, 4 skip, 5 todo, 1 candidate; die übrigen ~5.110 LZ77-Grafiken sind Tilesets/Sprites ohne Text.
+- [x] Verbleibende Menü- und Warnbilder klassifiziert: 3 done, 4 skip, 5 todo, 1 candidate; die übrigen ~5.110 LZ77-Grafiken sind Tilesets/Sprites ohne Text. Details: [GRAPHICS_STATUS.md](GRAPHICS_STATUS.md).
 - [ ] 5 Textgrafiken nach dem Freeze übersetzen (2 Link-Warnungen, Trainerpass-Orden, PC-/Box-Menü, Copyright-Zeile).
 - [ ] Automatische Strip-Ernte für weitere Atlanten (Glyphwerk `gfx stripfont-batch`).
 
