@@ -15,6 +15,8 @@ Dieses Repository ist die **Review- und Koordinationsstelle**. Es enthält keine
 | Bot-Abdeckung | 264 von 12.741 Einträgen = **2,072 %** mit mindestens einer gesehenen Seite |
 | Release | Freeze bis **09.12.2026**, danach erster Patch |
 
+Details zum Grafikstand und zur Frage „wie viele Tilesets fehlen?“ stehen in [docs/GRAPHICS_STATUS.md](docs/GRAPHICS_STATUS.md).
+
 Die 2,072 % sind **keine** Übersetzungsquote. Sie sagen, wie viele Katalogeinträge mindestens eine wörtlich im Textpuffer gesehene Seite haben: Schlafzimmer → Wohnzimmer (Mama-Dialog) → Pallet Town → Labor → Starterwahl → Rivale-Kampf → Route 1 → Vertania City → Markt (Oaks Paket) → **Pokédex von Prof. Eich** → Route 2 → Torhaus → Viridian-Wald. Die frühere Annahme eines Softlocks in der Starter-Szene war falsch: Es ist eine Dialogschleife, und Eingaben wirken in jedem textfreien Fenster. Der Weg ist ohne Savestate gelöst; die Oak-Dialoge liegen jetzt als Trace vor (17 Pufferstände). Kurze Standardseiten wie Danke! können mehrere Einträge gleichzeitig belegen, deshalb ist die Zahl eine Obergrenze für vollständig gesehene Szenen; 45 Einträge sind als ganzer Puffer wörtlich belegt. Übersetzt sind alle Einträge; menschlich geprüft ist keiner.
 
 ## Was hier entsteht
