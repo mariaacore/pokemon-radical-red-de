@@ -12,10 +12,10 @@ Dieses Repository ist die **Review- und Koordinationsstelle**. Es enthält keine
 | Menschliches Review | **0** — alle Einträge stehen auf `review: "ai"` |
 | Zeilenüberläufe | **0** echte Überläufe in 16 Kategorien |
 | Grafik | Trainerpass, Titel-Starttext und Summary-Labels nativ belegt |
-| Bot-Abdeckung | 64 von 12.741 Einträgen = **0,502 %** zur Laufzeit gesehen |
+| Bot-Abdeckung | 133 von 12.741 Einträgen = **1,044 %** zur Laufzeit gesehen |
 | Release | Freeze bis **09.12.2026**, danach erster Patch |
 
-Die 0,502 % sind **keine** Übersetzungsquote. Sie sagen, wie viele Strings ein Bot beim Kaltstart tatsächlich im Textpuffer gesehen hat. Übersetzt sind alle Einträge; menschlich geprüft ist keiner.
+Die 1,044 % sind **keine** Übersetzungsquote. Sie sagen, wie viele Strings ein Bot beim Kaltstart tatsächlich im Textpuffer gesehen hat: Schlafzimmer → Wohnzimmer (Mama-Dialog) → Pallet Town → Eichs Warnung → Labor. Dort blockiert die Starter-Auswahl die Eingabe; dieser Softlock ist dokumentiert und offen. Übersetzt sind alle Einträge; menschlich geprüft ist keiner.
 
 ## Was hier entsteht
 
