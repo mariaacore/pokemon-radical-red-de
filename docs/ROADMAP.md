@@ -19,12 +19,13 @@
 - [x] Kaltstart ohne Savestate bis ins Spiel.
 - [x] Porymap-Weltimport für Kollision, NPCs, Warps und Connections.
 - [x] Kaltstart-Route Schlafzimmer → Wohnzimmer → Pallet Town → Eichs Labor
-      (Mama-Dialog gelöst, 133 Einträge = 1,044 % gesehen).
+      (Mama-Dialog gelöst; damals 133 Einträge = 1,044 % gesehen).
 - [x] Starter-Auswahl, Rivale-Kampf und Labor-Ausgang ohne Save gelöst; der Bot
       erreicht Route 1, Vertania City und den Markt. Die frühere Softlock-Annahme
       war falsch (Dialogschleife, Eingaben wirken in textfreien Fenstern).
 - [x] Oaks Paket im Markt abgeholt; Prof. Eich gibt Pokédex und Pokébälle.
-      Die Dialoge liegen noch in keinem Trace, die Abdeckung bleibt bei 1,044 %.
+      Die Dialoge sind als Trace belegt (17 Pufferstände); die Abdeckung steigt
+      auf 204 Einträge = 1,601 %, davon 29 als ganzer Puffer wörtlich.
 - [ ] Bot lernt Story-Ziele und läuft mehrere Areale ohne Save.
 - [ ] Laufzeitabdeckung über 10 %.
 
