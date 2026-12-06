@@ -19,9 +19,10 @@
 - [x] Kaltstart ohne Savestate bis ins Spiel.
 - [x] Porymap-Weltimport für Kollision, NPCs, Warps und Connections.
 - [x] Kaltstart-Route Schlafzimmer → Wohnzimmer → Pallet Town → Eichs Labor
-      (Mama-Dialog und Eichs Warnung gelöst, 133 Einträge = 1,044 % gesehen).
-- [ ] Starter-Auswahl im Labor: Eingabe ist nach dem Intro gesperrt (Softlock,
-      dokumentiert). Ohne diesen Schritt keine Route über das Labor hinaus.
+      (Mama-Dialog gelöst, 133 Einträge = 1,044 % gesehen).
+- [x] Starter-Auswahl, Rivale-Kampf und Labor-Ausgang ohne Save gelöst; der Bot
+      steht auf Route 1 (Map 3.19). Die frühere Softlock-Annahme war falsch
+      (Dialogschleife, Eingaben wirken in textfreien Fenstern).
 - [ ] Bot lernt Story-Ziele und läuft mehrere Areale ohne Save.
 - [ ] Laufzeitabdeckung über 10 %.
 
