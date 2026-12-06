@@ -1,0 +1,31 @@
+{
+ "max_sentence_words": 18,
+ "avoid": [
+  {
+   "pattern": "\\bEs ist wichtig\\b",
+   "hint": "Sag direkt, was zu tun ist."
+  },
+  {
+   "pattern": "\\bSie\\b",
+   "hint": "Das Spiel duzt den Spieler."
+  },
+  {
+   "pattern": "\\bwerden\\b",
+   "hint": "Aktiv formulieren, wenn es kürzer ist."
+  }
+ ],
+ "prefer": [
+  {
+   "from": "Pokemon",
+   "to": "Pokémon",
+   "hint": "Offizielle Schreibweise.",
+   "whole_word": true
+  },
+  {
+   "from": "Attacken-Typ",
+   "to": "Typ",
+   "hint": "Kürzer und kanonisch.",
+   "whole_word": true
+  }
+ ]
+}

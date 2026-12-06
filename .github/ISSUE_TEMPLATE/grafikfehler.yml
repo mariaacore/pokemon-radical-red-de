@@ -1,0 +1,25 @@
+name: Grafikfehler
+description: Falscher, abgeschnittener oder englischer Text in einer Grafik
+title: "[Grafik] "
+labels: ["graphics"]
+body:
+  - type: markdown
+    attributes:
+      value: "Bitte keine ROMs oder Patches anhängen. Ein Screenshot der betroffenen Stelle genügt."
+  - type: input
+    id: ort
+    attributes:
+      label: Ort
+      description: "Menü, Trainerpass, Titel, Kampf"
+    validations:
+      required: true
+  - type: textarea
+    id: beobachtet
+    attributes:
+      label: Was ist zu sehen
+    validations:
+      required: true
+  - type: textarea
+    id: erwartet
+    attributes:
+      label: Was sollte zu sehen sein

@@ -1,0 +1,32 @@
+name: Textfehler
+description: Falscher, fehlender oder unpassender deutscher Text
+title: "[Text] "
+labels: ["text"]
+body:
+  - type: markdown
+    attributes:
+      value: "Bitte keine ROMs, Patches, Spielstände oder Kataloge anhängen. Ein kurzer Satz Zitat reicht."
+  - type: input
+    id: ort
+    attributes:
+      label: Ort
+      description: "Stadt, Route, Gebäude, Menü oder Kampfsituation"
+    validations:
+      required: true
+  - type: textarea
+    id: falsch
+    attributes:
+      label: So steht es im Spiel
+      description: "Kurzes wörtliches Zitat"
+    validations:
+      required: true
+  - type: textarea
+    id: besser
+    attributes:
+      label: So sollte es heißen
+      description: "Vorschlag, optional mit Begründung"
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "z. B. Review-Build 0.1"

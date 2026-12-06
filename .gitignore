@@ -1,0 +1,23 @@
+# Never commit game data
+*.gba
+*.sav
+*.sa1
+*.ss0
+*.ss1
+*.ss2
+*.ss3
+*.ss4
+*.ips
+*.bps
+*.ups
+*.patch
+catalog*.json
+terms_de.json
+pointers.json
+rom/
+saves/
+patches/
+traces/
+.venv/
+__pycache__/
+*.pyc
