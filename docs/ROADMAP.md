@@ -21,8 +21,10 @@
 - [x] Kaltstart-Route Schlafzimmer → Wohnzimmer → Pallet Town → Eichs Labor
       (Mama-Dialog gelöst, 133 Einträge = 1,044 % gesehen).
 - [x] Starter-Auswahl, Rivale-Kampf und Labor-Ausgang ohne Save gelöst; der Bot
-      steht auf Route 1 (Map 3.19). Die frühere Softlock-Annahme war falsch
-      (Dialogschleife, Eingaben wirken in textfreien Fenstern).
+      erreicht Route 1, Vertania City und den Markt. Die frühere Softlock-Annahme
+      war falsch (Dialogschleife, Eingaben wirken in textfreien Fenstern).
+- [x] Oaks Paket im Markt abgeholt; Prof. Eich gibt Pokédex und Pokébälle.
+      Die Dialoge liegen noch in keinem Trace, die Abdeckung bleibt bei 1,044 %.
 - [ ] Bot lernt Story-Ziele und läuft mehrere Areale ohne Save.
 - [ ] Laufzeitabdeckung über 10 %.
 
