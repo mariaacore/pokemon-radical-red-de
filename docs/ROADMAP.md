@@ -25,7 +25,8 @@
       war falsch (Dialogschleife, Eingaben wirken in textfreien Fenstern).
 - [x] Oaks Paket im Markt abgeholt; Prof. Eich gibt Pokédex und Pokébälle.
       Die Dialoge sind als Trace belegt (17 Pufferstände); die Abdeckung steigt
-      auf 204 Einträge = 1,601 %, davon 29 als ganzer Puffer wörtlich.
+      auf 249 Einträge = 1,954 %, davon 40 als ganzer Puffer wörtlich.
+- [x] Route 2 und Viridian-Wald erreicht: alter Mann (Kaffee/Lehrkanal), Torhaus 15.0, Wald bei (29,62); der Waldtrainer bei (40,52) ist mit dem naiven Kampfverhalten noch nicht besiegt (Whiteout ins Center).
 - [ ] Bot lernt Story-Ziele und läuft mehrere Areale ohne Save.
 - [ ] Laufzeitabdeckung über 10 %.
 
