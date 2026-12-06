@@ -12,10 +12,10 @@ Dieses Repository ist die **Review- und Koordinationsstelle**. Es enthält keine
 | Menschliches Review | **0** — alle Einträge stehen auf `review: "ai"` |
 | Zeilenüberläufe | **0** echte Überläufe in 16 Kategorien |
 | Grafik | Trainerpass, Titel-Starttext und Summary-Labels nativ belegt |
-| Bot-Abdeckung | 133 von 12.741 Einträgen = **1,044 %** zur Laufzeit gesehen |
+| Bot-Abdeckung | 204 von 12.741 Einträgen = **1,601 %** mit mindestens einer gesehenen Seite |
 | Release | Freeze bis **09.12.2026**, danach erster Patch |
 
-Die 1,044 % sind **keine** Übersetzungsquote. Sie sagen, wie viele Strings ein Bot beim Kaltstart tatsächlich im Textpuffer gesehen hat: Schlafzimmer → Wohnzimmer (Mama-Dialog) → Pallet Town → Labor → Starterwahl → Rivale-Kampf → Route 1 → Vertania City → Markt (Oaks Paket) → **Pokédex von Prof. Eich**. Die frühere Annahme eines Softlocks in der Starter-Szene war falsch: Es ist eine Dialogschleife, und Eingaben wirken in jedem textfreien Fenster. Der Weg ist ohne Savestate gelöst; die Abdeckung zählt aber nur getracte Texte, deshalb bleibt sie bei 133. Übersetzt sind alle Einträge; menschlich geprüft ist keiner.
+Die 1,601 % sind **keine** Übersetzungsquote. Sie sagen, wie viele Katalogeinträge mindestens eine wörtlich im Textpuffer gesehene Seite haben: Schlafzimmer → Wohnzimmer (Mama-Dialog) → Pallet Town → Labor → Starterwahl → Rivale-Kampf → Route 1 → Vertania City → Markt (Oaks Paket) → **Pokédex von Prof. Eich**. Die frühere Annahme eines Softlocks in der Starter-Szene war falsch: Es ist eine Dialogschleife, und Eingaben wirken in jedem textfreien Fenster. Der Weg ist ohne Savestate gelöst; die Oak-Dialoge liegen jetzt als Trace vor (17 Pufferstände). Kurze Standardseiten wie Danke! können mehrere Einträge gleichzeitig belegen, deshalb ist die Zahl eine Obergrenze für vollständig gesehene Szenen; 29 Einträge sind als ganzer Puffer wörtlich belegt. Übersetzt sind alle Einträge; menschlich geprüft ist keiner.
 
 ## Was hier entsteht
 
