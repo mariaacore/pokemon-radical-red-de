@@ -15,7 +15,7 @@ Dieses Repository ist die **Review- und Koordinationsstelle**. Es enthält keine
 | Bot-Abdeckung | 133 von 12.741 Einträgen = **1,044 %** zur Laufzeit gesehen |
 | Release | Freeze bis **09.12.2026**, danach erster Patch |
 
-Die 1,044 % sind **keine** Übersetzungsquote. Sie sagen, wie viele Strings ein Bot beim Kaltstart tatsächlich im Textpuffer gesehen hat: Schlafzimmer → Wohnzimmer (Mama-Dialog) → Pallet Town → Labor → Starterwahl → Rivale-Kampf → Route 1. Die frühere Annahme eines Softlocks in der Starter-Szene war falsch: Es ist eine Dialogschleife, und Eingaben wirken in jedem textfreien Fenster. Übersetzt sind alle Einträge; menschlich geprüft ist keiner.
+Die 1,044 % sind **keine** Übersetzungsquote. Sie sagen, wie viele Strings ein Bot beim Kaltstart tatsächlich im Textpuffer gesehen hat: Schlafzimmer → Wohnzimmer (Mama-Dialog) → Pallet Town → Labor → Starterwahl → Rivale-Kampf → Route 1 → Vertania City → Markt (Oaks Paket) → **Pokédex von Prof. Eich**. Die frühere Annahme eines Softlocks in der Starter-Szene war falsch: Es ist eine Dialogschleife, und Eingaben wirken in jedem textfreien Fenster. Der Weg ist ohne Savestate gelöst; die Abdeckung zählt aber nur getracte Texte, deshalb bleibt sie bei 133. Übersetzt sind alle Einträge; menschlich geprüft ist keiner.
 
 ## Was hier entsteht
 
